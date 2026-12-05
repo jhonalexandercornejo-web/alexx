@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Para Dessire</title>
+<style>
+:root{color-scheme:light;--bg:#fff3f6;--card:#ffffff;--ink:#4a1d2b;--soft:#9a6071;--acc:#e0446a;--line:#f6d3db;--grass:#9fd8a0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;text-align:center;overflow-x:hidden}
+main{max-width:520px;margin:0 auto;padding:32px 18px 56px;position:relative;z-index:1}
+h1{font-size:2.3rem;margin:0 0 .1em;color:var(--acc)}
+.sub{color:var(--soft);font-style:italic;margin:0 0 14px;line-height:1.5}
+svg{display:block;width:100%;height:auto}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3.6s ease-in-out infinite}
+.sway:nth-child(2n){animation-delay:-1.2s}.sway:nth-child(3n){animation-delay:-2.2s}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.garden{background:linear-gradient(var(--bg),var(--card));border-radius:20px;border:1px solid var(--line);overflow:hidden}
+.garden{position:relative}.garden .sway{cursor:pointer}
+.sway.pop{animation:pop .6s ease}@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35) rotate(6deg)}100%{transform:scale(1)}}
+.bf{position:absolute;font-size:22px;pointer-events:none;z-index:2;animation:fly 12s ease-in-out infinite}.b1{top:22%;left:4%}.b2{top:45%;left:38%;animation-duration:15s;animation-delay:-4s}.b3{top:12%;left:52%;animation-duration:10s;animation-delay:-2s}
+@keyframes fly{0%,100%{transform:translate(0,0) rotate(-10deg)}25%{transform:translate(90px,-25px) rotate(10deg)}50%{transform:translate(170px,20px) rotate(-8deg)}75%{transform:translate(70px,45px) rotate(12deg)}}
+.score{position:absolute;top:8px;left:10px;font-size:.85rem;color:var(--soft);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px;pointer-events:none;z-index:3}
+.up{position:absolute;pointer-events:none;font-size:20px;z-index:3;animation:up 1s forwards}@keyframes up{to{transform:translateY(-40px);opacity:0}}
+.env{font-size:60px;cursor:pointer;display:inline-block;animation:beat 1.6s infinite}@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.letter{max-height:0;overflow:hidden;opacity:0;transition:all .7s ease;text-align:left;font-style:italic;line-height:1.65}.letter.open{max-height:420px;opacity:1;margin-top:12px}
+.sm{background:var(--card);color:var(--acc);border:1px solid var(--line);font-size:.9rem;padding:7px 16px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;text-align:left}
+.card h2{margin:0 0 4px;font-size:1.15rem;color:var(--acc)}
+.card p{margin:0;line-height:1.55}
+.bear{max-width:210px;margin:6px auto;cursor:pointer}
+.hint{color:var(--soft);font-size:.9rem;margin:0}
+button{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:1.05rem;cursor:pointer;margin-top:10px}
+#msg{margin-top:14px;line-height:1.6;min-height:1.6em}
+.p{position:fixed;top:-30px;font-size:20px;opacity:.8;animation:fall 9s linear infinite;z-index:0;pointer-events:none}
+@keyframes fall{to{transform:translateY(115vh) rotate(300deg)}}
+.p:nth-of-type(1){left:8%}.p:nth-of-type(2){left:28%;animation-delay:-3s}.p:nth-of-type(3){left:50%;animation-delay:-6s}.p:nth-of-type(4){left:70%;animation-delay:-1.5s}.p:nth-of-type(5){left:90%;animation-delay:-4.5s}
+</style>
+</head>
+<body>
+<span class="p">🌸</span><span class="p">🌷</span><span class="p">🌹</span><span class="p">🌸</span><span class="p">🌷</span>
+<main>
+<h1>Para Dessire</h1>
+<p class="sub">Apenas te estoy conociendo y ya quise regalarte un jardín entero.</p>
+<button id="mus" class="sm">🎶 Activar música</button>
+<audio id="aud" loop preload="auto" src="aquel.m4a"></audio>
+
+<div class="garden"><span class="bf b1">🦋</span><span class="bf b2">🐝</span><span class="bf b3">🦋</span><div class="score" id="score">🌷 Toca las flores</div>
+<svg viewBox="0 0 360 190" role="img" aria-label="Jardín de rosas, tulipanes y claveles">
+<defs>
+<symbol id="rose" viewBox="-20 -20 40 40" overflow="visible"><g fill="#c91f48"><circle cx="0" cy="-10" r="9"/><circle cx="9.5" cy="-3" r="9"/><circle cx="6" cy="8.5" r="9"/><circle cx="-6" cy="8.5" r="9"/><circle cx="-9.5" cy="-3" r="9"/></g><circle r="11" fill="#e23b62"/><g fill="#ef5f81"><circle cx="0" cy="-5" r="6"/><circle cx="5" cy="-1.5" r="6"/><circle cx="3" cy="4.5" r="6"/><circle cx="-3" cy="4.5" r="6"/><circle cx="-5" cy="-1.5" r(" width="" height="">
+<symbol id="tulip" viewBox="-20 -24 40 40" overflow="visible"><path d="M-13,-6 C-14,-16 -11,-21 -8,-24 C-5,-18 -2,-13 0,-8 C-2,6 -12,6 -13,-6Z" fill="#ff6f9c"/><path d="M13,-6 C14,-16 11,-21 8,-24 C5,-18 2,-13 0,-8 C2,6 12,6 13,-6Z" fill="#ff6f9c"/><path d="M0,-22 C-9,-12 -9,4 0,9 C9,4 9,-12 0,-22Z" fill="#ff93b6"/><path d="M-3,-12 C-5,-6 -4,0 -1,4" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="clavel" viewBox="-20 -20 40 40" overflow="visible"><g fill="#ffa9c4" stroke="#ff7aa0" stroke-width=".6"><circle cx="10" cy="0" r="6"/><circle cx="8.7" cy="5" r="6"/><circle cx="5" cy="8.7" r="6"/><circle cx="0" cy="10" r="6"/><circle cx="-5" cy="8.7" r="6"/><circle cx="-8.7" cy="5" r="6"/><circle cx="-10" cy="0" r="6"/><circle cx="-8.7" cy="-5" r="6"/><circle cx="-5" cy="-8.7" r="6"/><circle cx="0" cy="-10" r="6"/><circle cx="5" cy="-8.7" r="6"/><circle cx="8.7" cy="-5" r="6"/></g><g fill="#ff8fb1" stroke="#ff6f98" stroke-width=".5"><circle cx="5.5" cy="0" r="4"/><circle cx="3.9" cy="3.9" r="4"/><circle cx="0" cy="5.5" r="4"/><circle cx="-3.9" cy="3.9" r="4"/><circle cx="-5.5" cy="0" r="4"/><circle cx="-3.9" cy="-3.9" r="4"/><circle cx="0" cy="-5.5" r="4"/><circle cx="3.9" cy="-3.9" r="4"/></g><circle r="3" fill="#e84d7e"/></symbol>
+</defs>
+<rect y="160" width="360" height="30" fill="var(--grass)"/><g id="more"></g>
+<g class="sway"><path d="M40,160 V108" stroke="#4f9d5a" stroke-width="3"/><path d="M40,145 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M40,134 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#tulip" x="22" y="86" width="36" height="36"/></g>
+<g class="sway"><path d="M95,160 V88" stroke="#4f9d5a" stroke-width="3"/><path d="M95,145 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M95,134 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#rose" x="73" y="62" width="44" height="44"/></g>
+<g class="sway"><path d="M150,160 V112" stroke="#4f9d5a" stroke-width="3"/><path d="M150,148 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M150,138 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#clavel" x="130" y="92" width="40" height="40"/></g>
+<g class="sway"><path d="M205,160 V82" stroke="#4f9d5a" stroke-width="3"/><path d="M205,145 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M205,134 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#tulip" x="184" y="58" width="42" height="42"/></g>
+<g class="sway"><path d="M258,160 V100" stroke="#4f9d5a" stroke-width="3"/><path d="M258,145 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M258,134 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#rose" x="238" y="78" width="40" height="40"/></g>
+<g class="sway"><path d="M315,160 V84" stroke="#4f9d5a" stroke-width="3"/><path d="M315,145 q-16,-2 -22,-16 q16,0 22,16z" fill="#5fb06b"/><path d="M315,134 q16,-2 22,-16 q-16,0 -22,16z" fill="#4f9d5a"/><use href="#clavel" x="292" y="60" width="46" height="46"/></g>
+</svg>
+</div>
+
+<div class="card"><h2>🌹 Rosas</h2><p>Por lo bonito que es descubrirte poco a poco.</p></div>
+<div class="card"><h2>🌷 Tulipanes</h2><p>Porque tu sola presencia hace que todo se sienta más suave.</p></div>
+<div class="card"><h2>💐 Claveles</h2><p>Por las ganas que tengo de seguir conociéndote.</p></div>
+<div class="card"><h2>🐻 Osito azul</h2><p>Me dijeron que es tu favorito: protector, sincero y de corazón noble. Me caen muy bien los gruñones tiernos.</p></div>
+
+<svg class="bear" id="bear" viewBox="0 0 200 190" role="img" aria-label="Osito gruñón, toca para que sonría">
+<circle cx="52" cy="48" r="22" fill="#6f93d1"/><circle cx="148" cy="48" r="22" fill="#6f93d1"/>
+<circle cx="52" cy="48" r="11" fill="#bcd0f0"/><circle cx="148" cy="48" r="11" fill="#bcd0f0"/>
+<circle cx="100" cy="105" r="70" fill="#7fa3e0"/>
+<ellipse cx="100" cy="128" rx="30" ry="23" fill="#e6eefb"/>
+<ellipse cx="100" cy="118" rx="9" ry="6" fill="#2f55a4"/>
+<circle cx="76" cy="92" r="6" fill="#2b1612"/><circle cx="124" cy="92" r="6" fill="#2b1612"/>
+<path id="brows" d="M62,78 L88,86 M138,78 L112,86" stroke="#2b1612" stroke-width="5" stroke-linecap="round"/>
+<path id="mouth" d="M86,142 Q100,132 114,142" fill="none" stroke="#4a2a22" stroke-width="4" stroke-linecap="round"/>
+<g id="cloud"><ellipse cx="100" cy="14" rx="30" ry="10" fill="#8aa0b8"/><path d="M84,26 l-3,8 M100,26 l-3,8 M116,26 l-3,8" stroke="#6f8bb0" stroke-width="3" stroke-linecap="round"/></g>
+<g id="blush" opacity="0"><circle cx="66" cy="112" r="8" fill="#ff8fa8"/><circle cx="134" cy="112" r="8" fill="#ff8fa8"/></g>
+</svg>
+<p class="hint" id="hint">Este osito azul es para ti. Tócalo 🐻💙</p>
+
+<div class="card" style="text-align:center"><div class="env" id="env">💌</div><p class="hint">Toca el sobre para abrir tu carta</p><div class="letter" id="letter"><p>Dessire:</p><p>Apenas te estoy conociendo, y ya me gusta cómo se siente hablar contigo. Hice este jardín porque quería verte sonreír. Ojalá me dejes seguir descubriendo qué más te hace feliz.</p><p>Con cariño. 🌷</p></div></div>
+<button id="btn">Una cosa más 💌</button>
+<p id="msg"></p>
+</main>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg',g=document.getElementById('more'),s=7,T=['rose','tulip','clavel'];
+  function r(){s=(s*9301+49297)%233280;return s/233280}
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+  for(var i=0;i<46;i++){
+    var x=6+i*(348/45)+(r()-.5)*10,sz=28+r()*22,y=36+r()*88,top=y+sz*.3;
+    var f=el('g',{'class':'sway'});f.style.animationDelay=(-r()*4).toFixed(2)+'s';
+    f.appendChild(el('path',{d:'M'+x+',162 V'+top,stroke:'#4f9d5a','stroke-width':2.5}));
+    if(r()>.4){var ly=top+(162-top)*.55;
+      f.appendChild(el('path',{d:'M'+x+','+ly+' q-13,-2 -17,-13 q13,0 17,13z',fill:'#5fb06b'}));
+      f.appendChild(el('path',{d:'M'+x+','+(ly-8)+' q13,-2 17,-13 q-13,0 -17,13z',fill:'#4f9d5a'}));}
+    f.appendChild(el('use',{href:'#'+T[Math.floor(r()*3)],x:x-sz/2,y:y-sz/2,width:sz,height:sz}));
+    g.appendChild(f);
+  }
+})();
+var ac,iv=null,st=0,CH=[[261.63,329.63,392],[220,261.63,329.63],[174.61,220,261.63],[196,246.94,293.66]];
+function nt(f){var t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.07,t+.06);g.gain.exponentialRampToValueAtTime(.0001,t+2.4);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+2.5)}
+var CL=[0,3,6,10,12],R=[110,146.83,164.81,110],M=[0,0,1,2,3,2,1,0],PN=[[220,261.63,329.63,440],[293.66,349.23,440,587.33],[246.94,329.63,415.3,493.88],[220,261.63,329.63,440]];
+function hit(ty,f,d,v,f2){var t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d+.02)}
+function step(){
+  var p=st%16,b=p%8,c=Math.floor(st/8)%4,ch=PN[c];
+  if(CL.indexOf(p)>-1)hit('triangle',2000,.07,.05);
+  if(b===3||b===6||b===7)hit('sine',b===7?330:200,.16,.12,b===7?250:130);
+  if(b===3||b===6){hit('triangle',R[c],.45,.16);hit('sine',R[c]*2,.4,.05)}
+  if(b===1||b===3||b===4||b===6||b===7){hit('triangle',ch[M[b]],.6,.05);hit('sine',ch[M[b]]*2,.4,.018)}
+  st++
+}
+var au=document.getElementById('aud');
+document.getElementById('mus').addEventListener('click',function(){
+  if(au.paused){au.play();this.textContent='🔇 Apagar música'}else{au.pause();this.textContent='🎶 Activar música'}
+});
+document.getElementById('env').addEventListener('click',function(){
+  var l=document.getElementById('letter');l.classList.toggle('open');this.textContent=l.classList.contains('open')?'💖':'💌';
+});
+var n=0,gd=document.querySelector('.garden'),scr=document.getElementById('score');
+gd.addEventListener('click',function(e){
+  var f=e.target.closest&&e.target.closest('.sway');if(!f)return;
+  f.classList.remove('pop');void f.getBoundingClientRect();f.classList.add('pop');
+  setTimeout(function(){f.classList.remove('pop')},600);
+  n++;scr.textContent=n>=15?'💐 ¡Hiciste florecer el jardín! ('+n+')':'🌷 Flores que tocaste: '+n;
+  var r=gd.getBoundingClientRect(),p=document.createElement('span');p.className='up';p.textContent='💗';
+  p.style.left=(e.clientX-r.left-10)+'px';p.style.top=(e.clientY-r.top-20)+'px';gd.appendChild(p);
+  setTimeout(function(){p.remove()},1000);
+});
+var on=false,b=document.getElementById('bear');
+b.addEventListener('click',function(){
+  on=!on;
+  document.getElementById('brows').setAttribute('d',on?'M62,82 Q75,74 88,82 M138,82 Q125,74 112,82':'M62,78 L88,86 M138,78 L112,86');
+  document.getElementById('mouth').setAttribute('d',on?'M82,136 Q100,156 118,136':'M86,142 Q100,132 114,142');
+  document.getElementById('cloud').style.display=on?'none':'';
+  document.getElementById('blush').setAttribute('opacity',on?'1':'0');
+  document.getElementById('hint').textContent=on?'Hasta el osito azul sonríe pensando en ti 💗':'Este osito azul es para ti. Tócalo 🐻💙';
+});
+document.getElementById('btn').addEventListener('click',function(){
+  document.getElementById('msg').textContent='Dessire, ojalá este jardín te haya sacado una sonrisa. Me encantaría seguir conociéndote. 🌷';
+});
+</script>
+</body>
+</html>
